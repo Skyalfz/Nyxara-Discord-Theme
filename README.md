@@ -1,14 +1,59 @@
+<div align="center">
+
 # Nyxara
 
-A personalized modification of the **ClearVision v7** theme for Discord (compatible with BetterDiscord and Vencord).
+[![Language: CSS](badges/css.svg)](https://github.com)
+[![Base: ClearVision v7](badges/base.svg)](https://github.com)
+[![License: Apache-2.0](badges/license.svg)](https://github.com)
 
-## ✨ What Was Modified
-* **Background & Assets:** Replaced the default wallpaper and home icon with custom assets.
-* **Color Palette:** Adjusted main accent, hover, and shading variables to match the new theme.
-* **UI Tweaks:** Minor CSS adjustments for personal preference.
+![Nyxara Preview](preview.png)
 
-## 🎨 Credits & Original Theme
-* **Original Theme:** [ClearVision v7](https://github.com/ClearVision/ClearVision-v7) created by the **ClearVision Team** (Zerthox & contributors).
-* **Custom Modifications & Assets:** Edited by **[@skyalfz]**.
+*A custom midnight-purple modification of **ClearVision v7** for BetterDiscord and Vencord.*
 
-> *Disclaimer: This is an unofficial fork/modification of ClearVision. All core CSS architecture belongs to the original ClearVision developers.*
+</div>
+
+### ✨ Theme Variants
+Nyxara features custom purple-and-lavender shading tailored for every Discord appearance mode:
+- **Light** — Frosted Lavender
+- **Ash** — Twilight Violet
+- **Dark** — Deep Amethyst
+- **Onyx** — Midnight Void
+
+### Features
+- Supports Discord's visual refresh (new UI & chat input)
+- Compatible with both **BetterDiscord** and **Vencord** in a single file
+- Custom neon violet accents (`#9d00ffa6`) and midnight-purple glass shading
+- Automatically receives core UI updates from ClearVision v7
+
+## Installing
+
+**For BetterDiscord and Vencord (Local File):**
+
+Download `Nyxara.theme.css` from this repository and move it into your client's themes folder:
+- **BetterDiscord:** `%appdata%\BetterDiscord\themes`
+- **Vencord:** `%appdata%\Vencord\themes`
+
+**For Using the Theme Online (Vencord / Vesktop):**
+
+Paste the direct GitHub Pages link into **User Settings > Vencord > Themes > Online Themes**:
+```text
+https://github.io
+```
+
+## Customizing
+
+To override colors or background settings in your client's Custom CSS box, add any variables you'd like to change:
+
+```css
+:root {
+  --main-color: #9d00ffa6;
+  --hover-color: #9500ff;
+  --background-image: url(https://github.io);
+}
+```
+
+## 🎨 Credits & License
+- **Original Theme:** [ClearVision v7](https://github.com) by the **ClearVision Team** (Zerthox & contributors), licensed under the **Apache License 2.0**.
+- **Nyxara Modification & Palette:** Customized by **[@skyalfz](https://github.com)**.
+
+> *Disclaimer: Nyxara is an unofficial modification of ClearVision v7. All core CSS architecture belongs to the ClearVision Team.*
