@@ -6,6 +6,9 @@
 [![License: Apache-2.0](badges/license.svg)](https://github.com/Skyalfz/Nyxara-Discord-Theme/blob/main/LICENSE)
 
 ![Nyxara Preview](assets/preview.png)
+> *Disclaimer: Nyxara never used zip for theme to download.'except' from the official github*
+[![Github Nyxara](https://img.shields.io/badge/Website-Github-white)](https://github.com/Skyalfz/Nyxara-Discord-Theme)
+[![Download Nyxara Theme](https://img.shields.io/badge/Nyxara-Download-red)](https://github.com/Skyalfz/Nyxara-Discord-Theme/releases/download/BetterDiscord-Vencord-Theme/Nyxara.theme.css)
 
 *A custom midnight-purple modification of **ClearVision v7** for BetterDiscord and Vencord.*
 
@@ -46,7 +49,7 @@ To override colors or background settings in your client's Custom CSS box, add a
 :root {
   --main-color: #9d00ffa6;
   --hover-color: #9500ff;
-  --background-image: url(https://example.);
+  --background-image: url(https://example.com);
 }
 ```
 
