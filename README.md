@@ -8,7 +8,6 @@
 
 *A custom midnight-purple modification of **ClearVision v7** for BetterDiscord and Vencord.*
 
-</div>
 
 ### ✨ Theme Variants
 Nyxara features custom purple-and-lavender shading tailored for every Discord appearance mode:
