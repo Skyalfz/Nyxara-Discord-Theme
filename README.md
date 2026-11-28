@@ -7,7 +7,9 @@
 
 ![Nyxara Preview](assets/preview.png)
 > *Disclaimer: Nyxara never used zip for theme to download.'except' from the official github*
+
 [![Github Nyxara](https://img.shields.io/badge/Website-Github-white)](https://github.com/Skyalfz/Nyxara-Discord-Theme)
+
 [![Download Nyxara Theme](https://img.shields.io/badge/Nyxara-Download-red)](https://github.com/Skyalfz/Nyxara-Discord-Theme/releases/download/BetterDiscord-Vencord-Theme/Nyxara.theme.css)
 
 *A custom midnight-purple modification of **ClearVision v7** for BetterDiscord and Vencord.*
