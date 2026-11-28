@@ -1,0 +1,107 @@
+/**
+ * @name Nyxara
+ * @author skyalfz
+ * @version 1.0.0
+ * @description A custom midnight-purple modification of ClearVision v7 for BetterDiscord and Vencord. Highly recomend for BetterDiscord
+ * @source https://github.com/Skyalfz/SkyAlfz-discord-theme /* my own modified ClearVision v7
+ * @source https://github.com/ClearVision/ClearVision-v7/blob/master/ClearVision-v7.theme.css /* The official Source
+ * @website https://github.io
+ */
+/* IMPORT CSS */
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
+@import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
+/* SETTINGS */
+:root {
+  /* ACCENT COLORS */
+  --main-color: #9d00ffa6; /* main accent color (hex, rgb or hsl) [default: #2780e6] */
+  --hover-color: #9500ff; /* hover accent color (hex, rgb or hsl) [default: #1e63b3] */
+  --success-color: #43b581; /* positive accent color (hex, rgb or hsl) [default: #43b581] */
+  --danger-color: #982929; /* danger accent color (hex, rgb or hsl) [default: #982929] */
+  /* STATUS COLORS */
+  --online-color: #43b581; /* online status color (hex, rgb or hsl) [default: #43b581] */
+  --idle-color: #faa61a; /* idle status color (hex, rgb or hsl) [default: #faa61a] */
+  --dnd-color: #982929; /* dnd status color (hex, rgb or hsl) [default: #982929] */
+  --streaming-color: #593695; /* streaming status color (hex, rgb or hsl) [default: #593695] */
+  --offline-color: #808080; /* offline/invisible status color (hex, rgb or hsl) [default: #808080] */
+  /* APP BACKGROUND */
+  --background-shading-percent: 100%; /* app background shading amount (0 for complete smoothness) [default: 100%] */
+  --background-image: url(https://wallpapercave.com/wp/wp14787545.png); /* app background image (link must be HTTPS) [default: url(https://clearvision.github.io/images/sapphire.jpg)]*/
+  --background-position: center; /* app background position [default: center] */
+  --background-size: cover; /* app background size (px) [default: cover] */
+  --background-attachment: fixed; /* app background attachment [default: fixed] */
+  --background-filter: saturate(calc(var(--saturation-factor, 1) * 1)); /* app background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: saturate(calc(var(--saturation-factor, 1) * 1))] */
+  /* USER POPOUT BACKGROUND */
+  --user-popout-image: var(--background-image); /* user popout background image (link must be HTTPS) (not applied to nitro users) [default: var(--background-image)] */
+  --user-popout-position: var(--background-position); /* user popout position [default: var(--background-position)] */
+  --user-popout-size: var(--background-size); /* user popout size (px) [default: var(--background-size)] */
+  --user-popout-attachment: var(--background-attachment); /* user popout background attachment [default: var(--background-attachment)] */
+  --user-popout-filter: var(--background-filter); /* user popout background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: var(--background-filter);] */
+  /* USER MODAL BACKGROUND */
+  --user-modal-image: var(--background-image); /* user modal background image (link must be HTTPS) (not applied to nitro users) [default: var(--background-image)] */
+  --user-modal-position: var(--background-position); /* user modal position [default: var(--background-position)] */
+  --user-modal-size: var(--background-size); /* user modal size (px) [default: var(--background-size)] */
+  --user-modal-attachment: var(--background-attachment); /* user modal background attachment [default: var(--background-attachment)] */
+  --user-modal-filter: var(--background-filter); /* user modal background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: var(--background-filter);] */
+  /* HOME ICON */
+  --home-icon: url(https://clearvision.github.io/icons/discord.svg); /* home button icon (link must be HTTPS) [default: url(https://clearvision.github.io/icons/discord.svg)]*/
+  --home-size: cover; /* home button icon size (px) [default:cover] */
+  /* FONTS */
+  --main-font: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif; /* main font for app (font must be installed) [default: gg sans, Helvetica Neue, Helvetica, Arial, sans-serif] */
+  --code-font: Consolas, "gg mono", "Liberation Mono", Menlo, Courier, monospace; /* font for codeblocks (font must be installed) [default: Consolas, Liberation Mono, Menlo, Courier, monospace] */
+  /* CHANNEL COLORS */
+  --channel-normal: var(--interactive-text-default); /* channel text color [default: var(--interactive-text-default)] */
+  --channel-muted: var(--interactive-muted); /* muted channel text color [default: var(--interactive-muted)] */
+  --channel-hover: var(--interactive-text-hover); /* hovered channel text color [default: var(--interactive-text-hover)] */
+  --channel-selected: var(--interactive-text-active); /* selected channel text color [default: var(--interactive-text-active)] */
+  --channel-selected-bg: var(--main-color); /* selected channel background [default: var(--main-color)] */
+  --channel-unread: var(--main-color); /* unread channel text color [default: var(--main-color)] */
+  --channel-unread-hover: var(--hover-color); /* unread channel hover color [default: var(--hover-color)] */
+  /* ACCESSIBILITY */
+  --focus-color: var(--main-color); /* outline when pressing TAB key [default: var(--main-color)] */
+}
+
+/* THEME SPECIFIC SHADING */
+/* LIGHT THEME (Nyxara Frosted Lavender) */
+:is(.theme-light, .theme-dark .theme-light) {
+  --background-shading: rgba(245, 238, 255, 0.35); /* soft lavender app background tint */
+  --card-shading: rgba(248, 242, 255, 0.45); /* frosted lilac cards */
+  --popout-shading: rgba(250, 245, 255, 0.85); /* crisp light-violet popouts & menus */
+  --modal-shading: rgba(245, 238, 255, 0.7); /* tinted modal overlay */
+  --input-shading: rgba(45, 15, 75, 0.12); /* subtle plum-tinted text input boxes */
+  --normal-text: #241734; /* deep midnight-plum primary text */
+  --muted-text: #624e7a; /* muted violet-gray secondary text */
+}
+
+/* ASH THEME (Nyxara Twilight Violet) */
+:is(.theme-dark, .theme-light .theme-dark) {
+  --background-shading: rgba(28, 16, 48, 0.45); /* twilight violet background tint */
+  --card-shading: rgba(42, 24, 72, 0.38); /* translucent amethyst cards */
+  --popout-shading: rgba(34, 19, 58, 0.82); /* deep violet popouts & menus */
+  --modal-shading: rgba(28, 16, 48, 0.65); /* twilight modal overlay */
+  --input-shading: rgba(190, 140, 255, 0.1); /* soft lilac-tinted text input boxes */
+  --normal-text: #efe8fc; /* crisp pale-lavender primary text */
+  --muted-text: #b19fd1; /* muted orchid-gray secondary text */
+}
+
+/* DARK THEME (Nyxara Deep Amethyst) */
+:is(.theme-darker, .theme-light .theme-darker) {
+  --background-shading: rgba(18, 9, 32, 0.65); /* deep amethyst background tint */
+  --card-shading: rgba(28, 14, 50, 0.45); /* dark royal-purple cards */
+  --popout-shading: rgba(22, 11, 40, 0.86); /* rich dark-violet popouts & menus */
+  --modal-shading: rgba(18, 9, 32, 0.72); /* deep amethyst modal overlay */
+  --input-shading: rgba(175, 120, 255, 0.08); /* subtle violet-tinted text input boxes */
+  --normal-text: #f5f0ff; /* bright lavender-white primary text */
+  --muted-text: #9d8bc2; /* muted lavender-slate secondary text */
+}
+
+/* ONYX THEME (Nyxara Midnight Void) */
+:is(.theme-midnight, .theme-light .theme-midnight) {
+  --background-shading: rgba(9, 4, 18, 0.82); /* midnight-void black-purple tint */
+  --card-shading: rgba(18, 8, 34, 0.5); /* ultra-dark obsidian-violet cards */
+  --popout-shading: rgba(13, 6, 25, 0.9); /* near-black violet popouts & menus */
+  --modal-shading: rgba(9, 4, 18, 0.8); /* midnight-void modal overlay */
+  --input-shading: rgba(160, 100, 255, 0.07); /* faint neon-purple tinted input boxes */
+  --normal-text: #ece6f7; /* clean silver-lavender primary text */
+  --muted-text: #8876a8; /* dark muted-violet secondary text */
+}
