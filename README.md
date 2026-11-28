@@ -2,8 +2,7 @@
 
 # Nyxara
 
-[![Language: CSS](badges/css.svg)]([https://github.com](https://raw.githubusercontent.com/Skyalfz/Nyxara-Discord-Theme/main/Nyxara.theme.css
-))
+[![Language: CSS](badges/css.svg)]([https://github.com](https://raw.githubusercontent.com/Skyalfz/Nyxara-Discord-Theme/main/Nyxara.theme.css))
 [![Base: ClearVision v7](badges/base.svg)]([https://github.com](https://github.com/ClearVision/ClearVision-v7/blob/master/README.md))
 [![License: Apache-2.0](badges/license.svg)]([https://github.com](https://github.com/Skyalfz/Nyxara-Discord-Theme/blob/main/LICENSE))
 
