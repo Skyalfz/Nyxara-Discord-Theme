@@ -1,5 +1,3 @@
-<div align="center">
-
 # Nyxara
 
 [![Language: CSS](badges/css.svg)](https://raw.githubusercontent.com/Skyalfz/Nyxara-Discord-Theme/main/Nyxara.theme.css)
@@ -37,7 +35,7 @@ Download `Nyxara.theme.css` from this repository and move it into your client's 
 
 Paste the direct GitHub Pages link into **User Settings > Vencord > Themes > Online Themes**:
 ```text
-https://github.io
+https://skyalfz.github.io/Nyxara-Discord-Theme/Nyxara.theme.css
 ```
 
 ## Customizing
@@ -48,12 +46,12 @@ To override colors or background settings in your client's Custom CSS box, add a
 :root {
   --main-color: #9d00ffa6;
   --hover-color: #9500ff;
-  --background-image: url(https://github.io);
+  --background-image: url(https://example.);
 }
 ```
 
 ## 🎨 Credits & License
-- **Original Theme:** [ClearVision v7](https://github.com) by the **ClearVision Team** (Zerthox & contributors), licensed under the **Apache License 2.0**.
-- **Nyxara Modification & Palette:** Customized by **[@skyalfz](https://github.com)**.
+- **Original Theme:** [ClearVision v7](https://github.com/ClearVision/ClearVision-v7) by the **ClearVision Team** (Zerthox & contributors), licensed under the **Apache License 2.0**.
+- **Nyxara Modification & Palette:** Customized by **[skyalfz](https://github.com/Skyalfz/Nyxara-Discord-Theme/tree/main)**.
 
 > *Disclaimer: Nyxara is an unofficial modification of ClearVision v7. All core CSS architecture belongs to the ClearVision Team.*
