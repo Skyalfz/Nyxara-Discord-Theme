@@ -17,3 +17,27 @@
   width: var(--members-width, 240px) !important;
   min-width: var(--members-width, 240px) !important;
 }
+
+/* CUSTOMIZABLE ROLE & CATEGORY DIVIDER LINES */
+.membersGroup_86es0b,
+.name_yOdhm_,
+.headerText_Bce46W,
+.header_6zZYhF {
+  color: var(--divider-text-color, #c266ff) !important;
+}
+
+.membersGroup_86es0b:before,
+.name_yOdhm_::before,
+.headerText_Bce46W::before,
+.header_6zZYhF::before {
+  height: 2px;
+  background: linear-gradient(to left, var(--divider-line-color, #b84dff) 75%, color-mix(in srgb, var(--divider-line-color, #b84dff) 25%, transparent)) !important;
+}
+
+.membersGroup_86es0b:after,
+.name_yOdhm_::after,
+.headerText_Bce46W::after,
+.header_6zZYhF::after {
+  height: 2px;
+  background: linear-gradient(to right, var(--divider-line-color, #b84dff) 75%, color-mix(in srgb, var(--divider-line-color, #b84dff) 25%, transparent)) !important;
+}
