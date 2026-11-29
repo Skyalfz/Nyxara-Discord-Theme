@@ -58,6 +58,10 @@
   --channel-unread-hover: var(--hover-color); /* unread channel hover color [default: var(--hover-color)] */
   /* ACCESSIBILITY */
   --focus-color: var(--main-color); /* outline when pressing TAB key [default: var(--main-color)] */
+    /* SIDEBAR WIDTHS */
+  --channel-width: 240px; /* left channel & DM list width [default: 240px] */
+  --members-width: 240px; /* right members list width [default: 240px] */
+
 }
 
 /* THEME SPECIFIC SHADING */
