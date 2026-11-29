@@ -17,6 +17,9 @@
   --hover-color: #9500ff; /* hover accent color (hex, rgb or hsl) [default: #1e63b3] */
   --success-color: #43b581; /* positive accent color (hex, rgb or hsl) [default: #43b581] */
   --danger-color: #982929; /* danger accent color (hex, rgb or hsl) [default: #982929] */
+  /* DIVIDER & HEADER LINES */
+  --divider-text-color: #c266ff; /* role & category header text color [default: #c266ff] */
+  --divider-line-color: #b84dff; /* role & category horizontal line color [default: #b84dff] */
   /* STATUS COLORS */
   --online-color: #43b581; /* online status color (hex, rgb or hsl) [default: #43b581] */
   --idle-color: #faa61a; /* idle status color (hex, rgb or hsl) [default: #faa61a] */
@@ -28,7 +31,7 @@
   --background-image: url(https://skyalfz.github.io/Nyxara-Discord-Theme/assets/wallpaper.png); /* app background image (link must be HTTPS) [default: url(https://clearvision.github.io/images/sapphire.jpg)]*/
   --background-position: center; /* app background position [default: center] */
   --background-size: cover; /* app background size (px) [default: cover] */
-  --background-attachment: fixed; /* app background attachment [default: fixed] */
+  --background-attachment: scroll; /* app background attachment [default: scroll] */
   --background-filter: saturate(calc(var(--saturation-factor, 1) * 1)); /* app background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: saturate(calc(var(--saturation-factor, 1) * 1))] */
   /* USER POPOUT BACKGROUND */
   --user-popout-image: var(--background-image); /* user popout background image (link must be HTTPS) (not applied to nitro users) [default: var(--background-image)] */
@@ -58,10 +61,9 @@
   --channel-unread-hover: var(--hover-color); /* unread channel hover color [default: var(--hover-color)] */
   /* ACCESSIBILITY */
   --focus-color: var(--main-color); /* outline when pressing TAB key [default: var(--main-color)] */
-    /* SIDEBAR WIDTHS */
+  /* SIDEBAR WIDTHS */
   --channel-width: 240px; /* left channel & DM list width [default: 240px] */
   --members-width: 240px; /* right members list width [default: 240px] */
-
 }
 
 /* THEME SPECIFIC SHADING */
