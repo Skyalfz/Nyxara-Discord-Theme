@@ -1,11 +1,12 @@
 /**
  * @name Nyxara
  * @author skyalfz
- * @version 1.0.1
+ * @version 1.1.0
  * @description A custom midnight-purple modification of ClearVision v7 for BetterDiscord and Vencord. Highly recommended for BetterDiscord
- * @source https://github.com/Skyalfz/Nyxara-Discord-Theme
- * @website https://skyalfz.github.io/Nyxara-Discord-Theme/
+ * @source https://github.com
+ * @website https://github.io
  */
+
 /* IMPORT CSS */
 @import url("https://skyalfz.github.io/Nyxara-Discord-Theme/src/Nyxara-main.css");
 @import url("https://skyalfz.github.io/Nyxara-Discord-Theme/src/Nyxara-betterdiscord.css");
@@ -28,25 +29,25 @@
   --offline-color: #808080; /* offline/invisible status color (hex, rgb or hsl) [default: #808080] */
   /* APP BACKGROUND */
   --background-shading-percent: 100%; /* app background shading amount (0 for complete smoothness) [default: 100%] */
-  --background-image: url(https://skyalfz.github.io/Nyxara-Discord-Theme/assets/wallpaper.png); /* app background image (link must be HTTPS) [default: url(https://clearvision.github.io/images/sapphire.jpg)]*/
+  --background-image: url(https://github.ioassets/wallpaper.png); /* app background image (link must be HTTPS) [default: url(https://github.io)]*/
   --background-position: center; /* app background position [default: center] */
   --background-size: cover; /* app background size (px) [default: cover] */
   --background-attachment: scroll; /* app background attachment [default: scroll] */
-  --background-filter: saturate(calc(var(--saturation-factor, 1) * 1)); /* app background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: saturate(calc(var(--saturation-factor, 1) * 1))] */
+  --background-filter: saturate(calc(var(--saturation-factor, 1) * 1)); /* app background adjustments (ex: blur, saturation, brightness) (more info: https://mozilla.org) [default: saturate(calc(var(--saturation-factor, 1) * 1))] */
   /* USER POPOUT BACKGROUND */
   --user-popout-image: var(--background-image); /* user popout background image (link must be HTTPS) (not applied to nitro users) [default: var(--background-image)] */
   --user-popout-position: var(--background-position); /* user popout position [default: var(--background-position)] */
   --user-popout-size: var(--background-size); /* user popout size (px) [default: var(--background-size)] */
   --user-popout-attachment: var(--background-attachment); /* user popout background attachment [default: var(--background-attachment)] */
-  --user-popout-filter: var(--background-filter); /* user popout background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: var(--background-filter);] */
+  --user-popout-filter: var(--background-filter); /* user popout background adjustments (ex: blur, saturation, brightness) (more info: https://mozilla.org) [default: var(--background-filter);] */
   /* USER MODAL BACKGROUND */
   --user-modal-image: var(--background-image); /* user modal background image (link must be HTTPS) (not applied to nitro users) [default: var(--background-image)] */
   --user-modal-position: var(--background-position); /* user modal position [default: var(--background-position)] */
   --user-modal-size: var(--background-size); /* user modal size (px) [default: var(--background-size)] */
   --user-modal-attachment: var(--background-attachment); /* user modal background attachment [default: var(--background-attachment)] */
-  --user-modal-filter: var(--background-filter); /* user modal background adjustments (ex: blur, saturation, brightness) (more info: https://developer.mozilla.org/en-US/docs/Web/CSS/filter) [default: var(--background-filter);] */
+  --user-modal-filter: var(--background-filter); /* user modal background adjustments (ex: blur, saturation, brightness) (more info: https://mozilla.org) [default: var(--background-filter);] */
   /* HOME ICON */
-  --home-icon: url(https://clearvision.github.io/icons/discord.svg); /* home button icon (link must be HTTPS) [default: url(https://clearvision.github.io/icons/discord.svg)]*/
+  --home-icon: url(https://github.io); /* home button icon (link must be HTTPS) [default: url(https://github.io)]*/
   --home-size: cover; /* home button icon size (px) [default:cover] */
   /* FONTS */
   --main-font: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif; /* main font for app (font must be installed) [default: gg sans, Helvetica Neue, Helvetica, Arial, sans-serif] */
@@ -61,9 +62,9 @@
   --channel-unread-hover: var(--hover-color); /* unread channel hover color [default: var(--hover-color)] */
   /* ACCESSIBILITY */
   --focus-color: var(--main-color); /* outline when pressing TAB key [default: var(--main-color)] */
-  /* SIDEBAR WIDTHS */
-  --channel-width: 240px; /* left channel & DM list width [default: 240px] */
-  --members-width: 240px; /* right members list width [default: 240px] */
+  /* SIDEBAR WIDTHS (UP TO DISCORD NATIVE 400PX MAX) */
+  --channel-width: 280px; /* left channel & DM list width (max: 400px) [default: 240px] */
+  --members-width: 280px; /* right members list width (max: 400px) [default: 240px] */
 }
 
 /* THEME SPECIFIC SHADING */
