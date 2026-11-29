@@ -3,10 +3,18 @@
 [class*="sidebar_"]:not([class*="sidebarRegion"]) {
   width: var(--channel-width, 240px) !important;
   min-width: var(--channel-width, 240px) !important;
+  max-width: var(--channel-width, 240px) !important;
 }
 
-[class*="membersWrap_"],
-[class*="members_"] {
+aside[class*="membersWrap_"],
+div[class*="membersWrap_"],
+div[class*="container_"]:has(> div[class*="membersWrap_"]),
+div[class*="container_"]:has(> aside[class*="membersWrap_"]),
+.container_86es0b,
+.membersWrap_86es0b,
+.members_86es0b {
   width: var(--members-width, 240px) !important;
   min-width: var(--members-width, 240px) !important;
+  max-width: var(--members-width, 240px) !important;
+  flex: 0 0 var(--members-width, 240px) !important;
 }
