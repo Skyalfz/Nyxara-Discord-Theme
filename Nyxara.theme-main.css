@@ -12,6 +12,7 @@
 @import url("https://skyalfz.github.io/Nyxara-Discord-Theme/src/Nyxara-betterdiscord.css");
 @import url("https://skyalfz.github.io/Nyxara-Discord-Theme/src/Nyxara-vencord.css");
 /* SETTINGS */
+
 :root {
   /* ACCENT COLORS */
   --main-color: #9d00ffa6; /* main accent color (hex, rgb or hsl) [default: #2780e6] */
@@ -33,7 +34,7 @@
   --background-position: center; /* app background position [default: center] */
   --background-size: cover; /* app background size (px) [default: cover] */
   --background-attachment: scroll; /* app background attachment [default: scroll] */
-  --background-filter: saturate(calc(var(--saturation-factor, 1) * 1)); /* app background adjustments (ex: blur, saturation, brightness) (more info: https://mozilla.org) [default: saturate(calc(var(--saturation-factor, 1) * 1))] */
+  --background-filter: none; /* app background adjustments (ex: blur, saturation, brightness) (more info: https://mozilla.org) [default: saturate(calc(var(--saturation-factor, 1) * 1))] */
   /* USER POPOUT BACKGROUND */
   --user-popout-image: var(--background-image); /* user popout background image (link must be HTTPS) (not applied to nitro users) [default: var(--background-image)] */
   --user-popout-position: var(--background-position); /* user popout position [default: var(--background-position)] */
@@ -47,7 +48,7 @@
   --user-modal-attachment: var(--background-attachment); /* user modal background attachment [default: var(--background-attachment)] */
   --user-modal-filter: var(--background-filter); /* user modal background adjustments (ex: blur, saturation, brightness) (more info: https://mozilla.org) [default: var(--background-filter);] */
   /* HOME ICON */
-  --home-icon: url(https://clearvision.github.io/icons/discord.svg); /* home button icon (link must be HTTPS) [default: url(https://github.io)]*/
+  --home-icon: url(https://skyalfz.github.io/Nyxara-Discord-Theme/assets/Icon.png); /* home button icon (link must be HTTPS) [default: url(https://github.io)]*/
   --home-size: cover; /* home button icon size (px) [default:cover] */
   /* FONTS */
   --main-font: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif; /* main font for app (font must be installed) [default: gg sans, Helvetica Neue, Helvetica, Arial, sans-serif] */
@@ -62,6 +63,9 @@
   --channel-unread-hover: var(--hover-color); /* unread channel hover color [default: var(--hover-color)] */
   /* ACCESSIBILITY */
   --focus-color: var(--main-color); /* outline when pressing TAB key [default: var(--main-color)] */
+  /* OPTIMIZE ANIMATION */
+  .wrapper_gFyPwI {
+  animation: none !important;
 }
 
 /* THEME SPECIFIC SHADING */
