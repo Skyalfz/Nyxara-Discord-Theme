@@ -29,7 +29,7 @@
   --offline-color: #808080; /* offline/invisible status color (hex, rgb or hsl) [default: #808080] */
   /* APP BACKGROUND */
   --background-shading-percent: 100%; /* app background shading amount (0 for complete smoothness) [default: 100%] */
-  --background-image: url(https://github.ioassets/wallpaper.png); /* app background image (link must be HTTPS) [default: url(https://github.io)]*/
+  --background-image: url(https://skyalfz.github.io/Nyxara-Discord-Theme/assets/wallpaper.png); /* app background image (link must be HTTPS) [default: url(https://github.io)]*/
   --background-position: center; /* app background position [default: center] */
   --background-size: cover; /* app background size (px) [default: cover] */
   --background-attachment: scroll; /* app background attachment [default: scroll] */
@@ -47,7 +47,7 @@
   --user-modal-attachment: var(--background-attachment); /* user modal background attachment [default: var(--background-attachment)] */
   --user-modal-filter: var(--background-filter); /* user modal background adjustments (ex: blur, saturation, brightness) (more info: https://mozilla.org) [default: var(--background-filter);] */
   /* HOME ICON */
-  --home-icon: url(https://github.io); /* home button icon (link must be HTTPS) [default: url(https://github.io)]*/
+  --home-icon: url(https://clearvision.github.io/icons/discord.svg); /* home button icon (link must be HTTPS) [default: url(https://github.io)]*/
   --home-size: cover; /* home button icon size (px) [default:cover] */
   /* FONTS */
   --main-font: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif; /* main font for app (font must be installed) [default: gg sans, Helvetica Neue, Helvetica, Arial, sans-serif] */
