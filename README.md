@@ -59,3 +59,6 @@ To override colors or background settings in your client's Custom CSS box, add a
 - **Nyxara Modification & Palette:** Customized by **[skyalfz](https://github.com/Skyalfz/Nyxara-Discord-Theme/tree/main)**.
 
 > *Disclaimer: Nyxara is an unofficial modification of ClearVision v7. All core CSS architecture belongs to the ClearVision Team.*
+
+## Our other product
+# Nyxara Plugin
