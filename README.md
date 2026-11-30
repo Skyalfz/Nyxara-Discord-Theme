@@ -62,3 +62,25 @@ To override colors or background settings in your client's Custom CSS box, add a
 
 ## Our other product
 # Nyxara Plugin
+
+![Nyxara Preview](assets/PLpreview.png)
+
+### Checkout our Nyxara Plugin [Here](https://github.com/Skyalfz/Nyxara-slider-plugin/tree/main)
+
+## Features
+
+- Set the member list width from 120 to 600 pixels.
+- Drag the member list's left edge to resize it.
+- Right-click the resize edge to restore the default width.
+- Smooth wheel scrolling throughout the client, with support for reduced-motion preferences.
+
+## Installation
+
+1. Download `NyxaraPlugin.js`.
+2. Move it into the application's plugin directory.
+3. Enable **Nyxara Plugin** in the plugin manager.
+
+## Settings
+
+- **Member List Width:** Adjust the width in pixels. The default is 240.
+- **Smooth Scrolling:** Enable or disable smooth mouse-wheel scrolling. It is enabled by default and automatically bypassed when reduced motion is requested by the system.
